@@ -1,0 +1,123 @@
+{
+  "versao": 1,
+  "conta": {
+    "username": "web7.creative",
+    "ig_user_id": "17841466146137042",
+    "composio_account": "instagram_remove-labial"
+  },
+  "regras": {
+    "publicar_somente_aprovado": true,
+    "janela_atraso_max_min": 180,
+    "intervalo_min_entre_posts_min": 180,
+    "max_posts_por_execucao": 1,
+    "nunca": [
+      "web7solucoes",
+      "apagar",
+      "editar",
+      "curtir",
+      "seguir"
+    ]
+  },
+  "itens": [
+    {
+      "id": "R01",
+      "quando": "2026-12-07T12:00:00-03:00",
+      "tipo": "REELS",
+      "legenda": "Essa rena ainda não tem cor. Quem pinta? 🦌\n\nEssa é a Faísca, a rena do duende Nino. Ela só ganha cor quando uma criança pega o lápis.\n\n👉 Que cor seu filho daria pra ela? Conta aqui embaixo.\n📌 Salva pra imprimir no fim de semana.\n📤 Manda pra alguém que tem criança em casa.\n\nColeção Natal do Nino: 3 livros de colorir em PDF para baixar e imprimir em casa. 90 páginas, de 4 a 9 anos. R$ 49,90 os 3 · link na bio.\n\n🤖 Ilustrações criadas com IA.\n\n#livrodecolorir #desenhoparacolorir #atividadesdenatal #atividadesinfantis",
+      "aprovado": true,
+      "midia": {
+        "video_url": "https://matgaspar.github.io/web7-creative-fila/midia/semana1/R01.mp4",
+        "cover_url": "https://matgaspar.github.io/web7-creative-fila/midia/semana1/R01_capa.jpg"
+      }
+    },
+    {
+      "id": "C01",
+      "quando": "2026-12-07T20:30:00-03:00",
+      "tipo": "CAROUSEL",
+      "legenda": "5 atividades pra segurar a criança na mesa da ceia (sem tela) 🎄\n\n1. Caça-palavras do mundo: achar \"Feliz Natal\" em 10 línguas.\n2. Quiz do viajante: 8 perguntas, e as respostas estão no fim do PDF.\n3. Ligue o país à tradição: uma linha de cada país até o costume dele.\n4. Passaporte de Natal: recortar os carimbos e colar (a tesoura fica com um adulto).\n5. A festa na minha casa: desenhar como é o Natal da família.\n\nAs 5 estão no Vol. 3, \"O Natal do Nino pelo Mundo\" (5 a 9 anos).\n\n📌 Salva pra imprimir antes do dia 24.\n📤 Manda pra quem vai receber a família este ano.\n💬 Qual delas seu filho faria primeiro?\n\nPDF para baixar e imprimir em casa: R$ 24,90 o Vol. 3, ou R$ 49,90 a Coleção Natal do Nino com os 3 livros · link na bio.\n\n🤖 Ilustrações criadas com IA.\n\n#atividadesdenatal #atividadesinfantis #natalcomcriancas #semtela",
+      "aprovado": true,
+      "midia": {
+        "image_urls": [
+          "https://matgaspar.github.io/web7-creative-fila/midia/semana1/C01_01.jpg",
+          "https://matgaspar.github.io/web7-creative-fila/midia/semana1/C01_02.jpg",
+          "https://matgaspar.github.io/web7-creative-fila/midia/semana1/C01_03.jpg",
+          "https://matgaspar.github.io/web7-creative-fila/midia/semana1/C01_04.jpg",
+          "https://matgaspar.github.io/web7-creative-fila/midia/semana1/C01_05.jpg",
+          "https://matgaspar.github.io/web7-creative-fila/midia/semana1/C01_06.jpg",
+          "https://matgaspar.github.io/web7-creative-fila/midia/semana1/C01_07.jpg"
+        ]
+      }
+    },
+    {
+      "id": "R02",
+      "quando": "2026-12-08T12:00:00-03:00",
+      "tipo": "REELS",
+      "legenda": "Seu filho vai pedir pra imprimir de novo 😅\n\nE pode: é PDF. Imprime a mesma página quantas vezes quiser, pra ele, pro irmão e pros primos.\n\n🎁 Comente NINO que eu te mando 3 páginas grátis no direct pra testar hoje.\n📌 Salva pra imprimir depois.\n📤 Manda pra quem vai ter criança na ceia.\n\nColeção Natal do Nino: 3 livros de colorir em PDF para baixar, 90 páginas, de 4 a 9 anos. R$ 49,90 os 3 · link na bio.\n\n🤖 Ilustrações criadas com IA.\n\n#livrodecolorir #desenhoparacolorir #atividadesinfantis #maternidadereal",
+      "aprovado": false,
+      "midia": {
+        "video_url": "https://matgaspar.github.io/web7-creative-fila/midia/semana1/R02.mp4",
+        "cover_url": "https://matgaspar.github.io/web7-creative-fila/midia/semana1/R02_capa.jpg"
+      }
+    },
+    {
+      "id": "R03",
+      "quando": "2026-12-09T12:00:00-03:00",
+      "tipo": "REELS",
+      "legenda": "Antes ✏️ / depois 🌈\n\nUma página do Nino, um estojo de lápis e uma tarde inteira.\n\n💬 Seu filho é do time que pinta dentro da linha ou do que pinta tudo de roxo?\n📌 Salva pra tarde de chuva.\n📤 Manda pra madrinha que vive procurando atividade.\n\nColeção Natal do Nino: 3 livros de colorir em PDF para baixar e imprimir em casa. 90 páginas, de 4 a 9 anos. R$ 49,90 os 3 · link na bio.\n\n🤖 Ilustrações criadas com IA.\n\n#livrodecolorir #desenhoparacolorir #pinturainfantil #atividadesdenatal",
+      "aprovado": false,
+      "midia": {}
+    },
+    {
+      "id": "C02",
+      "quando": "2026-12-09T20:30:00-03:00",
+      "tipo": "CAROUSEL",
+      "legenda": "Como funciona a Coleção Natal do Nino (em 3 passos) 👇\n\n1. Você compra na página, com Pix ou cartão.\n2. Assim que o pagamento é confirmado, os 3 PDFs ficam na sua área de compras da Hotmart, no site ou no app.\n3. Imprime em A4, escala 100%. Só as páginas que quiser, quantas vezes quiser.\n\nDica: em folha comum, canetinha pode marcar o verso. Imprima só de um lado ou use lápis de cor.\n\nA criança não precisa se cadastrar. Garantia de 7 dias.\n\n📌 Salva pra consultar na hora de imprimir.\n📤 Manda pra quem perguntou \"como recebo?\".\n💬 Ficou alguma dúvida? Pergunta aqui que eu respondo.\n\n3 livros de colorir em PDF para baixar, 90 páginas, de 4 a 9 anos. R$ 49,90 os 3 · link na bio.\n\n🤖 Ilustrações criadas com IA.\n\n#livrodecolorir #atividadesinfantis #atividadesdenatal #educacaoinfantil",
+      "aprovado": false,
+      "midia": {
+        "image_urls": []
+      }
+    },
+    {
+      "id": "R04",
+      "quando": "2026-12-10T12:00:00-03:00",
+      "tipo": "REELS",
+      "legenda": "O Nino perdeu a lista do Papai Noel. Ajuda ele? 📜\n\nNa véspera de Natal no Polo Norte, o duende Nino e a rena Faísca têm presente pra embrulhar, estrela pra pôr na árvore e trenó pra voar. E agora a lista sumiu.\n\n🎁 Comente NINO que eu te mando 3 páginas grátis no direct.\n📌 Salva pra ler com seu filho antes de dormir.\n📤 Manda pra quem tem um pequeno ansioso pelo Natal.\n\nColeção Natal do Nino: 3 livros de colorir em PDF para baixar, 90 páginas, de 4 a 9 anos. R$ 49,90 os 3 · link na bio.\n\n🤖 Ilustrações criadas com IA.\n\n#livrodecolorir #historiainfantil #atividadesdenatal #atividadesinfantis",
+      "aprovado": false,
+      "midia": {}
+    },
+    {
+      "id": "R05",
+      "quando": "2026-12-11T12:00:00-03:00",
+      "tipo": "REELS",
+      "legenda": "A ceia tem 2 horas. A paciência da criança tem 10 minutos. ⏳\n\nDeixa umas páginas do Nino impressas do lado do prato e o lápis no meio da mesa. Os adultos agradecem.\n\n💬 Quanto tempo seu filho aguenta na mesa? Chuta aí.\n📌 Salva pra imprimir no dia 23.\n📤 Manda pra quem vai cozinhar a ceia.\n\nColeção Natal do Nino: 3 livros de colorir em PDF para baixar e imprimir em casa. 90 páginas, de 4 a 9 anos. R$ 49,90 os 3 · link na bio.\n\n🤖 Ilustrações criadas com IA.\n\n#natalcomcriancas #atividadesdenatal #semtela #maternidadereal",
+      "aprovado": false,
+      "midia": {}
+    },
+    {
+      "id": "C03",
+      "quando": "2026-12-11T20:30:00-03:00",
+      "tipo": "CAROUSEL",
+      "legenda": "Como é o Natal em 10 países? 🌍 (salva pra contar pro seu filho)\n\n🇮🇸 Islândia: nas 13 noites antes do Natal, os 13 Rapazes do Yule chegam um de cada vez. Muitas crianças deixam um sapato na janela.\n🇩🇪 Alemanha: os mercados de Natal abrem no fim de novembro, com barraquinhas e biscoitos de gengibre.\n🇮🇹 Itália: montar presépios é tradição. Os de Nápoles são conhecidos no mundo todo.\n🇬🇭 Gana: muita gente veste a melhor roupa, especialmente a tradicional, e vai a cultos e visitas à família.\n🇧🇷 Brasil: na Folia de Reis, grupos vão de casa em casa cantando para os três reis magos.\n🇲🇽 México: as posadas vão de 16 a 24 de dezembro, com luzes, ponche, doces e piñatas.\n🇺🇸 Estados Unidos: em Washington fica a Árvore de Natal Nacional, tradição de todos os presidentes desde 1923.\n🇯🇵 Japão: um bolo muito querido é fofinho, com chantili e morangos.\n🇵🇭 Filipinas: o parol, lanterna em forma de estrela feita de bambu e papel, é o símbolo do Natal.\n🇦🇺 Austrália: o Natal cai no verão, e muita gente passa o dia na praia.\n\nCada país é uma página para colorir no Vol. 3, \"O Natal do Nino pelo Mundo\", com passaporte de 10 carimbos.\n\n💬 Qual país seu filho quer visitar primeiro?\n📤 Manda pra professora da turma.\n\nVol. 3 sozinho: R$ 24,90. Os 3 livros: R$ 49,90. PDF para baixar · link na bio.\n\n🤖 Ilustrações criadas com IA.\n\n#natalpelomundo #atividadesdenatal #educacaoinfantil #atividadesinfantis",
+      "aprovado": false,
+      "midia": {
+        "image_urls": []
+      }
+    },
+    {
+      "id": "R06",
+      "quando": "2026-12-12T12:00:00-03:00",
+      "tipo": "REELS",
+      "legenda": "Como é o Natal no Japão? Pinte e descubra 🇯🇵\n\nNo Japão, um bolo de Natal muito querido é fofinho, coberto de chantili e enfeitado com morangos. O Nino e a Faísca passaram por lá entregando presentes.\n\n💬 Seu filho trocaria o panetone pelo bolo de morango?\n📌 Salva pra pintar no fim de semana.\n📤 Manda pra quem ama viajar.\n\n\"O Natal do Nino pelo Mundo\": 10 países para colorir, de 5 a 9 anos. PDF para baixar, R$ 24,90, ou os 3 livros por R$ 49,90 · link na bio.\n\n🤖 Ilustrações criadas com IA.\n\n#natalpelomundo #livrodecolorir #atividadesinfantis #educacaoinfantil",
+      "aprovado": false,
+      "midia": {}
+    },
+    {
+      "id": "R07",
+      "quando": "2026-12-13T12:00:00-03:00",
+      "tipo": "REELS",
+      "legenda": "Presente de R$ 49,90 que não quebra nem precisa de pilha 🎁\n\n3 livros de colorir do Nino, 90 páginas. É PDF: você baixa, imprime em casa e entrega hoje mesmo. Se rasgar, imprime de novo.\n\n🎁 Comente NINO que eu te mando 3 páginas grátis no direct.\n📌 Salva pra lista de presentes.\n📤 Manda pra quem ainda não sabe o que dar pro afilhado.\n\nColeção Natal do Nino: PDF para baixar, de 4 a 9 anos. R$ 49,90 os 3 · link na bio.\n\n🤖 Ilustrações criadas com IA.\n\n#presentedenatal #livrodecolorir #atividadesinfantis #desenhoparacolorir",
+      "aprovado": false,
+      "midia": {}
+    }
+  ]
+}
