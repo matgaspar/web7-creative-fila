@@ -1,0 +1,286 @@
+{
+ "versao": 1,
+ "conta": {
+  "instagram": "verifactu.sinlios",
+  "facebook_page_id": "1432946123244813"
+ },
+ "regras": {
+  "janela_atraso_max_min": 180,
+  "max_posts_por_execucao": 1
+ },
+ "itens": [
+  {
+   "id": "25-modalidades",
+   "quando": "2027-01-13T15:30:00-03:00",
+   "legenda": "VERI*FACTU o «no verifactu»: las 2 modalidades, en un carrusel 🔀\n\nUna envía los registros a la AEAT; la otra los guarda firmados. La factura cambia un poco en cada caso.\n\nGuárdalo para cuando tu proveedor te pregunte cuál quieres.\n\nComenta CUÁNDO y te mando la calculadora por mensaje 📩\n\nContenido informativo. No somos la AEAT.\n#verifactu #pymes",
+   "aprovado": true,
+   "tipo": "CAROUSEL",
+   "midia": {
+    "image_urls": [
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/25-modalidades/01.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/25-modalidades/02.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/25-modalidades/03.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/25-modalidades/04.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/25-modalidades/05.jpg"
+    ]
+   }
+  },
+  {
+   "id": "26-pocos-clientes",
+   "quando": "2027-01-15T15:30:00-03:00",
+   "legenda": "¿Facturas poco? Esto es lo mínimo con Verifactu 👇\n\nMira cómo facturas, pregunta a tu proveedor y, si no usas programa, decide con calma cuál usar.\n\nMándaselo a ese amigo autónomo que «ya se pondrá».\n\nComenta CUÁNDO y te mando la calculadora por mensaje 📩\n\nContenido informativo. No somos la AEAT.\n#autonomos #verifactu",
+   "aprovado": true,
+   "tipo": "REELS",
+   "midia": {
+    "video_url": "https://matgaspar.github.io/web7-creative-fila/verifactu/26-pocos-clientes/26-pocos-clientes.mp4",
+    "cover_url": "https://matgaspar.github.io/web7-creative-fila/verifactu/26-pocos-clientes/capa.jpg"
+   }
+  },
+  {
+   "id": "27-preguntas-gestoria",
+   "quando": "2027-01-18T15:30:00-03:00",
+   "legenda": "Enero es mal mes para llamar a tu gestoría 📵\n\nMándale estas 3 preguntas por email y que conteste cuando pase el 303. Tú ganas tiempo y ella también.\n\nGuárdalo para copiarlas.\n\nComenta GESTORÍA y te mando el kit por mensaje 📩\n\nContenido informativo. No somos la AEAT.\n#autonomos #gestorias",
+   "aprovado": true,
+   "tipo": "CAROUSEL",
+   "midia": {
+    "image_urls": [
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/27-preguntas-gestoria/01.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/27-preguntas-gestoria/02.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/27-preguntas-gestoria/03.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/27-preguntas-gestoria/04.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/27-preguntas-gestoria/05.jpg"
+    ]
+   }
+  },
+  {
+   "id": "28-huella",
+   "quando": "2027-01-20T15:30:00-03:00",
+   "legenda": "La «huella» de Verifactu, explicada en 15 segundos 🔗\n\nCada factura deja un código que se encadena con el anterior. Si alguien la modifica, la cadena no cuadra. Por eso no se pueden borrar ni editar.\n\nTranquilo: lo calcula tu programa.\n\nComenta CUÁNDO y te mando la calculadora por mensaje 📩\n\nContenido informativo. No somos la AEAT.\n#verifactu",
+   "aprovado": true,
+   "tipo": "REELS",
+   "midia": {
+    "video_url": "https://matgaspar.github.io/web7-creative-fila/verifactu/28-huella/28-huella.mp4",
+    "cover_url": "https://matgaspar.github.io/web7-creative-fila/verifactu/28-huella/capa.jpg"
+   }
+  },
+  {
+   "id": "29-estados-b2b",
+   "quando": "2027-01-22T15:30:00-03:00",
+   "legenda": "Con la factura electrónica entre empresas no solo envías facturas: también avisas 📬\n\nAceptación, rechazo y pago. Así se miden los plazos de pago.\n\n¿Lo sabías? Te leo en comentarios.\n\nComenta CUÁNDO y te mando la calculadora por mensaje 📩\n\nContenido informativo. No somos la AEAT.\n#facturaelectronica #pymes",
+   "aprovado": true,
+   "tipo": "CAROUSEL",
+   "midia": {
+    "image_urls": [
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/29-estados-b2b/01.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/29-estados-b2b/02.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/29-estados-b2b/03.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/29-estados-b2b/04.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/29-estados-b2b/05.jpg"
+    ]
+   }
+  },
+  {
+   "id": "30-mito3-corregir",
+   "quando": "2027-01-25T15:30:00-03:00",
+   "legenda": "¿Multa o mito? #3: «Si te equivocas, ya no puedes corregir» ❌\n\nMito. Se corrige con rectificativa, como siempre. Lo único que cambia es que la original no desaparece.\n\nSemana del 303: guárdalo.\n\nComenta CUÁNDO y te mando la calculadora por mensaje 📩\n\nContenido informativo. No somos la AEAT.\n#verifactu #autonomos",
+   "aprovado": true,
+   "tipo": "REELS",
+   "midia": {
+    "video_url": "https://matgaspar.github.io/web7-creative-fila/verifactu/30-mito3-corregir/30-mito3-corregir.mp4",
+    "cover_url": "https://matgaspar.github.io/web7-creative-fila/verifactu/30-mito3-corregir/capa.jpg"
+   }
+  },
+  {
+   "id": "31-que-hace-programa",
+   "quando": "2027-01-27T15:30:00-03:00",
+   "legenda": "Checklist para tu proveedor de facturación ✅\n\n5 cosas que su programa tiene que hacer con Verifactu. Si duda en alguna, pídele fecha por escrito.\n\nGuárdalo y mándaselo.\n\nComenta CUÁNDO y te mando la calculadora por mensaje 📩\n\nContenido informativo. No somos la AEAT.\n#verifactu #pymes",
+   "aprovado": true,
+   "tipo": "CAROUSEL",
+   "midia": {
+    "image_urls": [
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/31-que-hace-programa/01.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/31-que-hace-programa/02.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/31-que-hace-programa/03.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/31-que-hace-programa/04.jpg"
+    ]
+   }
+  },
+  {
+   "id": "32-303-recordatorio",
+   "quando": "2027-01-29T15:30:00-03:00",
+   "legenda": "Recordatorio: 303 del 4T y 390 ⏰\n\nEste año el 30 de enero cae en sábado. Confirma la fecha exacta en la sede de la AEAT y revisa tus facturas antes de presentar.\n\nMándaselo a quien lo deja para el último día.\n\nComenta CUÁNDO y te mando la calculadora por mensaje 📩\n\nContenido informativo. No somos la AEAT.\n#autonomos #iva",
+   "aprovado": true,
+   "tipo": "REELS",
+   "midia": {
+    "video_url": "https://matgaspar.github.io/web7-creative-fila/verifactu/32-303-recordatorio/32-303-recordatorio.mp4",
+    "cover_url": "https://matgaspar.github.io/web7-creative-fila/verifactu/32-303-recordatorio/capa.jpg"
+   }
+  },
+  {
+   "id": "33-gestoria-ordenar",
+   "quando": "2027-02-01T15:30:00-03:00",
+   "legenda": "Gestoría: ya pasó el 303. Ahora toca ordenar la cartera 🗂️\n\nClasifica, apunta fechas y avisa por tandas. Es más fácil en febrero que en septiembre.\n\nEl Kit de la gestoría trae el checklist que calcula la fecha de cada cliente. Link en la bio.\n\nComenta GESTORÍA y te mando el kit por mensaje 📩\n\nContenido informativo. No somos la AEAT.\n#gestorias #asesorias",
+   "aprovado": true,
+   "tipo": "CAROUSEL",
+   "midia": {
+    "image_urls": [
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/33-gestoria-ordenar/01.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/33-gestoria-ordenar/02.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/33-gestoria-ordenar/03.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/33-gestoria-ordenar/04.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/33-gestoria-ordenar/05.jpg"
+    ]
+   }
+  },
+  {
+   "id": "34-347-que-es",
+   "quando": "2027-02-03T15:30:00-03:00",
+   "legenda": "Modelo 347, explicado en 15 segundos 📄\n\nOperaciones con un mismo cliente o proveedor por encima de 3.005,06 € en el año. Se presenta en febrero.\n\nGuárdalo y revisa tus importes.\n\nComenta CUÁNDO y te mando la calculadora por mensaje 📩\n\nContenido informativo. No somos la AEAT.\n#autonomos #pymes",
+   "aprovado": true,
+   "tipo": "REELS",
+   "midia": {
+    "video_url": "https://matgaspar.github.io/web7-creative-fila/verifactu/34-347-que-es/34-347-que-es.mp4",
+    "cover_url": "https://matgaspar.github.io/web7-creative-fila/verifactu/34-347-que-es/capa.jpg"
+   }
+  },
+  {
+   "id": "35-347-errores",
+   "quando": "2027-02-05T15:30:00-03:00",
+   "legenda": "3 errores típicos en el modelo 347 🚩\n\nIVA incluido, NIF correctos y el desglose por trimestres. Revísalo antes de presentarlo.\n\nGuárdalo para esta semana.\n\nComenta CUÁNDO y te mando la calculadora por mensaje 📩\n\nContenido informativo. No somos la AEAT.\n#autonomos #347",
+   "aprovado": true,
+   "tipo": "CAROUSEL",
+   "midia": {
+    "image_urls": [
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/35-347-errores/01.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/35-347-errores/02.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/35-347-errores/03.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/35-347-errores/04.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/35-347-errores/05.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/35-347-errores/06.jpg"
+    ]
+   }
+  },
+  {
+   "id": "36-mito4-grandes",
+   "quando": "2027-02-08T15:30:00-03:00",
+   "legenda": "¿Multa o mito? #4: «Verifactu es solo para empresas grandes» 🏢\n\nMito: también afecta a autónomos que facturan con programa. Las excepciones son País Vasco, Navarra y el SII.\n\nMándaselo a quien te lo dijo.\n\nComenta CUÁNDO y te mando la calculadora por mensaje 📩\n\nContenido informativo. No somos la AEAT.\n#verifactu #autonomos",
+   "aprovado": true,
+   "tipo": "REELS",
+   "midia": {
+    "video_url": "https://matgaspar.github.io/web7-creative-fila/verifactu/36-mito4-grandes/36-mito4-grandes.mp4",
+    "cover_url": "https://matgaspar.github.io/web7-creative-fila/verifactu/36-mito4-grandes/capa.jpg"
+   }
+  },
+  {
+   "id": "37-gestoria-cobrar",
+   "quando": "2027-02-10T15:30:00-03:00",
+   "legenda": "Gestoría: Verifactu es trabajo extra. Cóbralo 💼\n\nPrecio cerrado, paquete por tramos o dentro de la iguala. Lo que no funciona es hacerlo gratis en septiembre.\n\nEl Kit de la gestoría trae una propuesta de honorarios lista para enviar. Link en la bio.\n\nComenta GESTORÍA y te mando el kit por mensaje 📩\n\nContenido informativo. No somos la AEAT.\n#gestorias #asesorias",
+   "aprovado": true,
+   "tipo": "CAROUSEL",
+   "midia": {
+    "image_urls": [
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/37-gestoria-cobrar/01.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/37-gestoria-cobrar/02.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/37-gestoria-cobrar/03.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/37-gestoria-cobrar/04.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/37-gestoria-cobrar/05.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/37-gestoria-cobrar/06.jpg"
+    ]
+   }
+  },
+  {
+   "id": "38-gestoria-carta",
+   "quando": "2027-02-12T15:30:00-03:00",
+   "legenda": "Gestoría: la primera carta sobre Verifactu solo necesita 3 cosas ✉️\n\nQué es, a quién afecta y qué necesitas de tu cliente. Corta, sin tecnicismos.\n\nEn el Kit de la gestoría tienes las cartas listas en Word y PDF. Link en la bio.\n\nComenta GESTORÍA y te mando el kit por mensaje 📩\n\nContenido informativo. No somos la AEAT.\n#gestorias",
+   "aprovado": true,
+   "tipo": "REELS",
+   "midia": {
+    "video_url": "https://matgaspar.github.io/web7-creative-fila/verifactu/38-gestoria-carta/38-gestoria-carta.mp4",
+    "cover_url": "https://matgaspar.github.io/web7-creative-fila/verifactu/38-gestoria-carta/capa.jpg"
+   }
+  },
+  {
+   "id": "39-pyme-plan",
+   "quando": "2027-02-15T15:30:00-03:00",
+   "legenda": "Pyme: Verifactu en 5 pasos, sin parar de facturar 🏭\n\nInventario, proveedor, pruebas, equipo y factura electrónica. Empieza por el inventario esta semana.\n\nGuárdalo y compártelo con tu responsable de administración.\n\nComenta PYME y te mando los enlaces por mensaje 📩\n\nContenido informativo. No somos la AEAT.\n#pymes #verifactu",
+   "aprovado": true,
+   "tipo": "CAROUSEL",
+   "midia": {
+    "image_urls": [
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/39-pyme-plan/01.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/39-pyme-plan/02.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/39-pyme-plan/03.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/39-pyme-plan/04.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/39-pyme-plan/05.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/39-pyme-plan/06.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/39-pyme-plan/07.jpg"
+    ]
+   }
+  },
+  {
+   "id": "40-mito5-caro",
+   "quando": "2027-02-17T15:30:00-03:00",
+   "legenda": "¿Multa o mito? #5: «Tendré que pagar un programa carísimo» 💸\n\nNo necesariamente. Si ya tienes uno, pregunta por la actualización; si facturas poco, hay opciones sencillas.\n\n¿Cuánto pagas hoy por tu programa? Te leo.\n\nComenta CUÁNDO y te mando la calculadora por mensaje 📩\n\nContenido informativo. No somos la AEAT.\n#autonomos #verifactu",
+   "aprovado": true,
+   "tipo": "REELS",
+   "midia": {
+    "video_url": "https://matgaspar.github.io/web7-creative-fila/verifactu/40-mito5-caro/40-mito5-caro.mp4",
+    "cover_url": "https://matgaspar.github.io/web7-creative-fila/verifactu/40-mito5-caro/capa.jpg"
+   }
+  },
+  {
+   "id": "41-primer-dia",
+   "quando": "2027-02-19T15:30:00-03:00",
+   "legenda": "Así será tu primer día con Verifactu ☕\n\nFacturas como siempre; el QR y el registro los pone el programa. Lo único nuevo: lo emitido no se borra.\n\nMándaselo a quien está agobiado con esto.\n\nComenta CUÁNDO y te mando la calculadora por mensaje 📩\n\nContenido informativo. No somos la AEAT.\n#verifactu #autonomos",
+   "aprovado": true,
+   "tipo": "CAROUSEL",
+   "midia": {
+    "image_urls": [
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/41-primer-dia/01.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/41-primer-dia/02.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/41-primer-dia/03.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/41-primer-dia/04.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/41-primer-dia/05.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/41-primer-dia/06.jpg"
+    ]
+   }
+  },
+  {
+   "id": "42-tipos-cliente",
+   "quando": "2027-02-22T15:30:00-03:00",
+   "legenda": "Gestoría: tus clientes caben en 3 grupos ante Verifactu 👥\n\nEl del programa, el del Excel y el que no factura. Empieza por el del Excel.\n\n¿Cuántos tienes de cada? Te leo.\n\nComenta GESTORÍA y te mando el kit por mensaje 📩\n\nContenido informativo. No somos la AEAT.\n#gestorias #asesorias",
+   "aprovado": true,
+   "tipo": "REELS",
+   "midia": {
+    "video_url": "https://matgaspar.github.io/web7-creative-fila/verifactu/42-tipos-cliente/42-tipos-cliente.mp4",
+    "cover_url": "https://matgaspar.github.io/web7-creative-fila/verifactu/42-tipos-cliente/capa.jpg"
+   }
+  },
+  {
+   "id": "43-curso",
+   "quando": "2027-02-24T15:30:00-03:00",
+   "legenda": "¿Te toca implantar Verifactu en tu empresa? 🎓\n\n12 lecciones cortas: calendario, requisitos del programa, factura electrónica, avisos de pago y un plan de 90 días. 197 €, acceso de por vida y 14 días de garantía.\n\nLink en la bio.\n\nComenta PYME y te mando los enlaces por mensaje 📩\n\nContenido informativo. No somos la AEAT.\n#pymes #verifactu",
+   "aprovado": true,
+   "tipo": "CAROUSEL",
+   "midia": {
+    "image_urls": [
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/43-curso/01.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/43-curso/02.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/43-curso/03.jpg",
+     "https://matgaspar.github.io/web7-creative-fila/verifactu/43-curso/04.jpg"
+    ]
+   }
+  },
+  {
+   "id": "44-347-ultima",
+   "quando": "2027-02-26T15:30:00-03:00",
+   "legenda": "Recordatorio: modelo 347 ⏰\n\nEste año el 28 de febrero cae en domingo. Confirma la fecha exacta en la sede de la AEAT y revisa importes y NIF.\n\nMándaselo a tu socio.\n\nComenta CUÁNDO y te mando la calculadora por mensaje 📩\n\nContenido informativo. No somos la AEAT.\n#autonomos #347",
+   "aprovado": true,
+   "tipo": "REELS",
+   "midia": {
+    "video_url": "https://matgaspar.github.io/web7-creative-fila/verifactu/44-347-ultima/44-347-ultima.mp4",
+    "cover_url": "https://matgaspar.github.io/web7-creative-fila/verifactu/44-347-ultima/capa.jpg"
+   }
+  }
+ ]
+}
