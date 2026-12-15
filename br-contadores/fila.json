@@ -1,0 +1,293 @@
+[
+ {
+  "id": "c01-o-que-comeca",
+  "quando": "2026-12-16T12:00:00-03:00",
+  "tipo": "CAROUSEL",
+  "legenda": "01/01/2027: o que começa e o que fica para depois 🗓️\n\nCBS cobrada, PIS e Cofins extintos, IPI zerado e apuração assistida. ICMS, ISS e Simples continuam. No último slide, o que ainda não saiu (e por que ninguém deveria cravar alíquota hoje).\n\nSalva e manda para quem cuida da carteira aí.\n\nComente SIMULADOR que eu te mando o Simulador da reforma por DM 📩\n\nConteúdo informativo. Não substitui orientação jurídica. Web7, empresa de tecnologia.\n#reformatributaria #contabilidade #cbs",
+  "base": true,
+  "fixar": 1,
+  "image_urls": [
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c01-o-que-comeca/01.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c01-o-que-comeca/02.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c01-o-que-comeca/03.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c01-o-que-comeca/04.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c01-o-que-comeca/05.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c01-o-que-comeca/06.jpg"
+  ]
+ },
+ {
+  "id": "c02-nunca-na-ia",
+  "quando": "2026-12-16T12:05:00-03:00",
+  "tipo": "CAROUSEL",
+  "legenda": "5 coisas que nunca vão para uma IA pública (e o que fazer no lugar) 🔒\n\nNão existe lei de IA em vigor no Brasil, mas a LGPD e o sigilo profissional valem para todo prompt. Os 5 itens saem do seu processo amanhã, sem trocar de ferramenta.\n\nSalva e manda para quem mais usa IA no seu escritório.\n\nComente SIGILO que eu te mando a aula “Dados e sigilo na IA” por DM 📩\n\nConteúdo informativo. Não substitui orientação jurídica. Web7, empresa de tecnologia.\n#contabilidade #lgpd #inteligenciaartificial",
+  "base": true,
+  "fixar": 2,
+  "image_urls": [
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c02-nunca-na-ia/01.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c02-nunca-na-ia/02.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c02-nunca-na-ia/03.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c02-nunca-na-ia/04.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c02-nunca-na-ia/05.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c02-nunca-na-ia/06.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c02-nunca-na-ia/07.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c02-nunca-na-ia/08.jpg"
+  ]
+ },
+ {
+  "id": "c03-seu-cliente-sabe",
+  "quando": "2026-12-16T12:10:00-03:00",
+  "tipo": "REELS",
+  "legenda": "Seu cliente já sabe quanto vai pagar com a reforma? 🤔\n\nEle vai perguntar, e vai perguntar para você. O Simulador compara dois cenários de CBS e IBS e monta uma página pronta para mandar ao cliente. Os números vêm da calculadora oficial da Receita.\n\nComente SIMULADOR que eu te mando o link do Simulador por DM 📩\n\nNarração com voz gerada por IA. Conteúdo informativo. Não substitui orientação jurídica. Web7, empresa de tecnologia.\n#reformatributaria #contabilidade",
+  "base": true,
+  "fixar": 3,
+  "video_url": "https://matgaspar.github.io/web7-creative-fila/br-contadores/c03-seu-cliente-sabe/c03-seu-cliente-sabe.mp4",
+  "cover_url": "https://matgaspar.github.io/web7-creative-fila/br-contadores/c03-seu-cliente-sabe/capa.jpg"
+ },
+ {
+  "id": "c04-78-por-cento",
+  "quando": "2026-12-16T12:15:00-03:00",
+  "tipo": "CAROUSEL",
+  "legenda": "78% dos contadores usam IA toda semana. Alguém te ensinou a usar? 📊\n\nOs números são da pesquisa IOB, CFC e Fenacon: retrabalho manual é a maior dor, e só 2% veem a IA como ameaça. O que falta é método.\n\nVocê está nos 78%? Me conta nos comentários.\n\nComente IA que eu te mando o link do curso por DM 📩\n\nConteúdo informativo. Não substitui orientação jurídica. Web7, empresa de tecnologia.\n#contabilidade #inteligenciaartificial",
+  "base": true,
+  "image_urls": [
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c04-78-por-cento/01.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c04-78-por-cento/02.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c04-78-por-cento/03.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c04-78-por-cento/04.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c04-78-por-cento/05.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c04-78-por-cento/06.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c04-78-por-cento/07.jpg"
+  ]
+ },
+ {
+  "id": "c05-anonimizar",
+  "quando": "2026-12-16T12:20:00-03:00",
+  "tipo": "REELS",
+  "legenda": "Anonimizar um prompt em 30 segundos ✂️\n\nNome vira código, CNPJ e sócio saem, e fica só o que a tarefa precisa. A resposta da IA continua útil. (Os dados do exemplo são fictícios.)\n\nManda para quem cola extrato inteiro no ChatGPT 👀\n\nComente SIGILO que eu te mando a aula “Dados e sigilo na IA” por DM 📩\n\nNarração com voz gerada por IA. Conteúdo informativo. Não substitui orientação jurídica. Web7, empresa de tecnologia.\n#contabilidade #lgpd",
+  "base": true,
+  "video_url": "https://matgaspar.github.io/web7-creative-fila/br-contadores/c05-anonimizar/c05-anonimizar.mp4",
+  "cover_url": "https://matgaspar.github.io/web7-creative-fila/br-contadores/c05-anonimizar/capa.jpg"
+ },
+ {
+  "id": "c06-simples-hibrido",
+  "quando": "2026-12-16T12:25:00-03:00",
+  "tipo": "CAROUSEL",
+  "legenda": "Domingo, 20/12, é o último dia para desistir do Simples Híbrido ⏰\n\nQuem optou por apurar CBS e IBS fora do Simples em 2027 pode cancelar até domingo, pelo próprio contribuinte. Confira a carteira antes.\n\nManda para o sócio que cuida dos clientes do Simples.\n\nComente SIMULADOR que eu te mando o Simulador da reforma por DM 📩\n\nConteúdo informativo. Não substitui orientação jurídica. Web7, empresa de tecnologia.\n#simplesnacional #reformatributaria",
+  "ate": "2026-12-20T18:00:00-03:00",
+  "base": true,
+  "image_urls": [
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c06-simples-hibrido/01.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c06-simples-hibrido/02.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c06-simples-hibrido/03.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c06-simples-hibrido/04.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c06-simples-hibrido/05.jpg"
+  ]
+ },
+ {
+  "id": "c07-nao-existe-lei",
+  "quando": "2026-12-16T12:30:00-03:00",
+  "tipo": "CAROUSEL",
+  "legenda": "Não existe lei de IA em vigor no Brasil. Então pode tudo? Não 🙅\n\nO PL 2338 está parado na Câmara, mas a LGPD e o sigilo profissional valem para todo prompt. Quem responde pelo dado do cliente é o escritório.\n\nSalva para quando alguém disser que “a ANPD liberou”.\n\nComente SIGILO que eu te mando a aula “Dados e sigilo na IA” por DM 📩\n\nConteúdo informativo. Não substitui orientação jurídica. Web7, empresa de tecnologia.\n#lgpd #contabilidade #inteligenciaartificial",
+  "base": true,
+  "image_urls": [
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c07-nao-existe-lei/01.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c07-nao-existe-lei/02.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c07-nao-existe-lei/03.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c07-nao-existe-lei/04.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c07-nao-existe-lei/05.jpg"
+  ]
+ },
+ {
+  "id": "c08-so-uma-guia",
+  "quando": "2026-12-16T12:35:00-03:00",
+  "tipo": "REELS",
+  "legenda": "“É só emitir uma guia.” 🙃\n\nMarca o sócio que vai virar o ano conferindo nota.\n\nComente IA que eu te mando o link do curso “IA no Escritório Contábil” por DM 📩\n\nNarração com voz gerada por IA. Conteúdo informativo. Não substitui orientação jurídica. Web7, empresa de tecnologia.\n#contabilidade #contador",
+  "base": true,
+  "video_url": "https://matgaspar.github.io/web7-creative-fila/br-contadores/c08-so-uma-guia/c08-so-uma-guia.mp4",
+  "cover_url": "https://matgaspar.github.io/web7-creative-fila/br-contadores/c08-so-uma-guia/capa.jpg"
+ },
+ {
+  "id": "c09-colei-dados",
+  "quando": "2026-12-16T12:40:00-03:00",
+  "tipo": "CAROUSEL",
+  "legenda": "Colei dados do cliente no ChatGPT. E agora? 😬\n\nApague e confira o treinamento, registre, avalie o risco (LGPD, art. 48) e crie a regra para não repetir.\n\nManda para a equipe antes que aconteça.\n\nComente SIGILO que eu te mando a aula “Dados e sigilo na IA” por DM 📩\n\nConteúdo informativo. Não substitui orientação jurídica. Web7, empresa de tecnologia.\n#lgpd #contabilidade",
+  "base": true,
+  "image_urls": [
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c09-colei-dados/01.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c09-colei-dados/02.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c09-colei-dados/03.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c09-colei-dados/04.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c09-colei-dados/05.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c09-colei-dados/06.jpg"
+  ]
+ },
+ {
+  "id": "c10-dezembro",
+  "quando": "2026-12-17T19:30:00-03:00",
+  "tipo": "REELS",
+  "legenda": "Dezembro do contador em um reel 🎄😮‍💨\n\nUma coisa por vez: começa pela carteira do Simples, porque o prazo é domingo, 20/12.\n\nMarca quem está assim.\n\nComente SIMULADOR que eu te mando o Simulador da reforma por DM 📩\n\nNarração com voz gerada por IA. Conteúdo informativo. Não substitui orientação jurídica. Web7, empresa de tecnologia.\n#contabilidade #contador",
+  "ate": "2026-12-24T23:00:00-03:00",
+  "video_url": "https://matgaspar.github.io/web7-creative-fila/br-contadores/c10-dezembro/c10-dezembro.mp4",
+  "cover_url": "https://matgaspar.github.io/web7-creative-fila/br-contadores/c10-dezembro/capa.jpg"
+ },
+ {
+  "id": "c11-plano-gratis",
+  "quando": "2026-12-18T12:00:00-03:00",
+  "tipo": "CAROUSEL",
+  "legenda": "Conta pessoal × conta da empresa: a configuração que muda o sigilo ⚙️\n\nTreinamento, histórico e administração. Três perguntas antes de deixar a equipe usar qualquer IA com dado de cliente.\n\nManda para o sócio.\n\nComente SIGILO que eu te mando a aula “Dados e sigilo na IA” por DM 📩\n\nConteúdo informativo. Não substitui orientação jurídica. Web7, empresa de tecnologia.\n#lgpd #contabilidade #inteligenciaartificial",
+  "image_urls": [
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c11-plano-gratis/01.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c11-plano-gratis/02.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c11-plano-gratis/03.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c11-plano-gratis/04.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c11-plano-gratis/05.jpg"
+  ]
+ },
+ {
+  "id": "c12-checklist-virada",
+  "quando": "2026-12-21T12:00:00-03:00",
+  "tipo": "CAROUSEL",
+  "legenda": "Checklist da virada: 5 coisas para conferir antes de 01/01 ✅\n\nEmissor, cadastro, Simples, contratos e um recado para a carteira. E sem pânico: o erro de janeiro pode ser corrigido até o fim de fevereiro.\n\nSalva e vai marcando.\n\nComente SIMULADOR que eu te mando o Simulador da reforma por DM 📩\n\nConteúdo informativo. Não substitui orientação jurídica. Web7, empresa de tecnologia.\n#reformatributaria #contabilidade #cbs",
+  "ate": "2026-12-31T23:00:00-03:00",
+  "image_urls": [
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c12-checklist-virada/01.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c12-checklist-virada/02.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c12-checklist-virada/03.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c12-checklist-virada/04.jpg"
+  ]
+ },
+ {
+  "id": "c13-prompt-extrato",
+  "quando": "2026-12-22T19:30:00-03:00",
+  "tipo": "REELS",
+  "legenda": "O prompt que transforma extrato bagunçado em lista de pendências 📋\n\nCopie, cole os lançamentos SEM identificação e peça a lista no formato do cliente.\n\nSalva para usar no fechamento.\n\nComente IA que eu te mando o link do curso por DM 📩\n\nNarração com voz gerada por IA. Conteúdo informativo. Não substitui orientação jurídica. Web7, empresa de tecnologia.\n#contabilidade #inteligenciaartificial #prompt",
+  "video_url": "https://matgaspar.github.io/web7-creative-fila/br-contadores/c13-prompt-extrato/c13-prompt-extrato.mp4",
+  "cover_url": "https://matgaspar.github.io/web7-creative-fila/br-contadores/c13-prompt-extrato/capa.jpg"
+ },
+ {
+  "id": "c14-nao-muda",
+  "quando": "2026-12-23T12:00:00-03:00",
+  "tipo": "CAROUSEL",
+  "legenda": "O que NÃO muda em janeiro (e acalma o cliente) 😌\n\nICMS, ISS, Simples, MEI no DAS, IRPJ, CSLL e folha. Comece a conversa pelo que fica igual.\n\nManda para o cliente que está achando que tudo muda dia 1º.\n\nComente SIMULADOR que eu te mando o Simulador da reforma por DM 📩\n\nConteúdo informativo. Não substitui orientação jurídica. Web7, empresa de tecnologia.\n#reformatributaria #contabilidade",
+  "image_urls": [
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c14-nao-muda/01.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c14-nao-muda/02.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c14-nao-muda/03.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c14-nao-muda/04.jpg"
+  ]
+ },
+ {
+  "id": "c15-mensagem-ultimo-dia",
+  "quando": "2026-12-28T19:30:00-03:00",
+  "tipo": "REELS",
+  "legenda": "Para o cliente que manda nota no último dia 📨\n\nA IA escreve a mensagem, você revisa o tom e manda para a carteira de uma vez.\n\nMarca quem precisa disso em janeiro.\n\nComente IA que eu te mando o link do curso por DM 📩\n\nNarração com voz gerada por IA. Conteúdo informativo. Não substitui orientação jurídica. Web7, empresa de tecnologia.\n#contabilidade #contador",
+  "video_url": "https://matgaspar.github.io/web7-creative-fila/br-contadores/c15-mensagem-ultimo-dia/c15-mensagem-ultimo-dia.mp4",
+  "cover_url": "https://matgaspar.github.io/web7-creative-fila/br-contadores/c15-mensagem-ultimo-dia/capa.jpg"
+ },
+ {
+  "id": "c16-hoje-comeca",
+  "quando": "2027-01-01T12:00:00-03:00",
+  "tipo": "REELS",
+  "legenda": "Hoje começa a CBS 🎆\n\nPIS e Cofins saem, a CBS entra e a apuração de janeiro vem pré-preenchida, com correção até o fim de fevereiro.\n\nFeliz ano novo tributário.\n\nComente SIMULADOR que eu te mando o Simulador da reforma por DM 📩\n\nNarração com voz gerada por IA. Conteúdo informativo. Não substitui orientação jurídica. Web7, empresa de tecnologia.\n#reformatributaria #cbs #contabilidade",
+  "ate": "2027-01-03T23:00:00-03:00",
+  "video_url": "https://matgaspar.github.io/web7-creative-fila/br-contadores/c16-hoje-comeca/c16-hoje-comeca.mp4",
+  "cover_url": "https://matgaspar.github.io/web7-creative-fila/br-contadores/c16-hoje-comeca/capa.jpg"
+ },
+ {
+  "id": "c17-mei-110",
+  "quando": "2027-01-04T12:00:00-03:00",
+  "tipo": "CAROUSEL",
+  "legenda": "MEI vai a R$ 110 mil em 2027 (e R$ 140 mil em 2028) 📈\n\nO recolhimento continua pelo DAS. Vale revisar quem está perto do limite e quem saiu por estourar o teto.\n\nManda para quem atende MEI.\n\nComente SIMULADOR que eu te mando o Simulador da reforma por DM 📩\n\nConteúdo informativo. Não substitui orientação jurídica. Web7, empresa de tecnologia.\n#mei #reformatributaria",
+  "image_urls": [
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c17-mei-110/01.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c17-mei-110/02.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c17-mei-110/03.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c17-mei-110/04.jpg"
+  ]
+ },
+ {
+  "id": "c18-prompts-cbs",
+  "quando": "2027-01-06T12:00:00-03:00",
+  "tipo": "CAROUSEL",
+  "legenda": "3 prompts para explicar a CBS ao cliente 💬\n\nResumo sem jargão, dúvidas prováveis e o e-mail para a carteira. Antes de mandar, confira cada frase com a fonte oficial.\n\nSalva para usar esta semana.\n\nComente IA que eu te mando o link do curso por DM 📩\n\nConteúdo informativo. Não substitui orientação jurídica. Web7, empresa de tecnologia.\n#contabilidade #prompt #cbs",
+  "image_urls": [
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c18-prompts-cbs/01.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c18-prompts-cbs/02.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c18-prompts-cbs/03.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c18-prompts-cbs/04.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c18-prompts-cbs/05.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c18-prompts-cbs/06.jpg"
+  ]
+ },
+ {
+  "id": "c19-split-payment",
+  "quando": "2027-01-07T19:30:00-03:00",
+  "tipo": "REELS",
+  "legenda": "Split payment em 2027: opcional, sem pânico 💳\n\nA obrigatoriedade está prevista para 2028, mas ainda sem ato publicado com a data. Avise o cliente quando houver.\n\nSalva para conferir em 2028.\n\nComente SIMULADOR que eu te mando o Simulador da reforma por DM 📩\n\nNarração com voz gerada por IA. Conteúdo informativo. Não substitui orientação jurídica. Web7, empresa de tecnologia.\n#splitpayment #reformatributaria",
+  "video_url": "https://matgaspar.github.io/web7-creative-fila/br-contadores/c19-split-payment/c19-split-payment.mp4",
+  "cover_url": "https://matgaspar.github.io/web7-creative-fila/br-contadores/c19-split-payment/capa.jpg"
+ },
+ {
+  "id": "c20-segunda-feira",
+  "quando": "2027-01-08T12:00:00-03:00",
+  "tipo": "CAROUSEL",
+  "legenda": "Uma segunda-feira no escritório que usa IA e no que não usa ☕\n\nA diferença não é a ferramenta: é regra, instrução pronta e equipe usando do mesmo jeito.\n\nManda para o sócio.\n\nComente KIT que eu te mando o Kit do Escritório Contábil por DM 📩\n\nConteúdo informativo. Não substitui orientação jurídica. Web7, empresa de tecnologia.\n#contabilidade #gestao #inteligenciaartificial",
+  "image_urls": [
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c20-segunda-feira/01.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c20-segunda-feira/02.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c20-segunda-feira/03.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c20-segunda-feira/04.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c20-segunda-feira/05.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c20-segunda-feira/06.jpg"
+  ]
+ },
+ {
+  "id": "c21-21-por-cento",
+  "quando": "2027-01-11T12:00:00-03:00",
+  "tipo": "CAROUSEL",
+  "legenda": "21% das notas saíram sem os campos da CBS no teste de 2026 🧾\n\nEm 2027 isso pesa: a apuração assistida usa as notas emitidas. Confira o emissor da carteira.\n\nManda para quem cuida do fiscal.\n\nComente SIMULADOR que eu te mando o Simulador da reforma por DM 📩\n\nConteúdo informativo. Não substitui orientação jurídica. Web7, empresa de tecnologia.\n#reformatributaria #cbs #notafiscal",
+  "image_urls": [
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c21-21-por-cento/01.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c21-21-por-cento/02.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c21-21-por-cento/03.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c21-21-por-cento/04.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c21-21-por-cento/05.jpg"
+  ]
+ },
+ {
+  "id": "c22-tres-perguntas",
+  "quando": "2027-01-12T19:30:00-03:00",
+  "tipo": "REELS",
+  "legenda": "3 perguntas antes de adotar qualquer IA no escritório 🔍\n\nTreinamento, histórico e administração das contas.\n\nSalva para a próxima ferramenta que aparecer.\n\nComente SIGILO que eu te mando a aula “Dados e sigilo na IA” por DM 📩\n\nNarração com voz gerada por IA. Conteúdo informativo. Não substitui orientação jurídica. Web7, empresa de tecnologia.\n#lgpd #contabilidade",
+  "video_url": "https://matgaspar.github.io/web7-creative-fila/br-contadores/c22-tres-perguntas/c22-tres-perguntas.mp4",
+  "cover_url": "https://matgaspar.github.io/web7-creative-fila/br-contadores/c22-tres-perguntas/capa.jpg"
+ },
+ {
+  "id": "c23-apuracao-assistida",
+  "quando": "2027-01-13T12:00:00-03:00",
+  "tipo": "CAROUSEL",
+  "legenda": "Apuração assistida da CBS: 4 coisas para conferir antes de aceitar 🔎\n\nSaídas, entradas, cancelamentos e cadastro. E se errou janeiro, dá para corrigir até o fim de fevereiro.\n\nSalva para o primeiro fechamento.\n\nComente SIMULADOR que eu te mando o Simulador da reforma por DM 📩\n\nConteúdo informativo. Não substitui orientação jurídica. Web7, empresa de tecnologia.\n#cbs #reformatributaria #contabilidade",
+  "ate": "2027-02-26T23:00:00-03:00",
+  "image_urls": [
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c23-apuracao-assistida/01.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c23-apuracao-assistida/02.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c23-apuracao-assistida/03.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c23-apuracao-assistida/04.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c23-apuracao-assistida/05.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c23-apuracao-assistida/06.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c23-apuracao-assistida/07.jpg"
+  ]
+ },
+ {
+  "id": "c24-sete-modelos",
+  "quando": "2027-01-15T12:00:00-03:00",
+  "tipo": "CAROUSEL",
+  "legenda": "O que todo escritório deveria ter antes de liberar IA para a equipe 📁\n\nRegra de uso, ferramentas permitidas, instruções prontas, trilha por função e termo de ciência.\n\nManda para o sócio.\n\nComente KIT que eu te mando o Kit do Escritório Contábil por DM 📩\n\nConteúdo informativo. Não substitui orientação jurídica. Web7, empresa de tecnologia.\n#contabilidade #gestao #inteligenciaartificial",
+  "image_urls": [
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c24-sete-modelos/01.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c24-sete-modelos/02.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c24-sete-modelos/03.jpg",
+   "https://matgaspar.github.io/web7-creative-fila/br-contadores/c24-sete-modelos/04.jpg"
+  ]
+ }
+]
